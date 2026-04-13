@@ -11,11 +11,11 @@ license = {text = "MIT"}
 dependencies = [
   "typer>=0.12.0",
   "rich>=13.7.0",
-  "pydantic>=2.7.0",
-  "pydantic-settings>=2.3.0",
+  "pydantic>=2.13.0",
+  "pydantic-settings>=2.13.1",
   "structlog>=24.1.0",
   "pyyaml>=6.0.1",
-  "cryptography>=42.0.0",
+  "cryptography>=46.0.7",
 ]
 
 [project.optional-dependencies]
